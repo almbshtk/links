@@ -1,0 +1,102 @@
+body {
+    background-color: #000000;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    padding-top: 50px;
+}
+
+/* EDIT HERE: Profile Ring Colors */
+.profile-ring {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    border: 3px solid #b31b1b; /* Red inner ring */
+    outline: 4px solid #f1c40f; /* Gold outer ring */
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(241, 196, 15, 0.4);
+}
+
+.profile-img { width: 100%; height: 100%; object-fit: cover; }
+
+.subtitle {
+    color: #f1c40f;
+    margin-bottom: 35px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.links-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* EDIT HERE: Link Card Colors */
+.link-card {
+    background-color: #1a1a3a; /* Dark navy background */
+    color: white;
+    text-decoration: none;
+    padding: 16px 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid transparent;
+    transition: 0.2s ease-in-out;
+}
+
+/* HOVER EFFECT: Gold border like your screenshot */
+.link-card:hover {
+    border: 2px solid #f1c40f;
+    transform: scale(1.02);
+}
+
+.left-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon-box {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    color: #ffffff; /* Ensures icons stay white */
+}
+
+.label { font-weight: 500; }
+.arrow { color: #f1c40f; font-weight: bold; font-size: 1.2rem; }
+
+/* EDIT HERE: Space at the very bottom of the page */
+.bottom-spacer {
+    height: 50px; 
+    width: 100%;
+}
+
+/* Name Animation */
+#animate-name span {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: 0.3s ease;
+}
+#animate-name span.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
